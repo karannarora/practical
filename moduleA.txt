@@ -1,1 +1,2 @@
 I am module A
+New changes in moduleA
